@@ -97,7 +97,7 @@ adc-log-analyzer/
 * 외부 장비, API 키, 인터넷 연결 **불필요**
 
 ```bash
-git clone https://github.com/<your-id>/adc-log-analyzer.git
+git clone https://github.com/backsunggi/adc-log-analyzer.git
 cd adc-log-analyzer
 
 python -m venv .venv
