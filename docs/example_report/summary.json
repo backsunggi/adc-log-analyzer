@@ -1,0 +1,237 @@
+{
+  "generated_at": "2026-11-22T23:41:33",
+  "input": {
+    "file": "sample_data/adc_capture.bin",
+    "meta": {
+      "fs": 50000.0,
+      "bits": 12,
+      "dtype": "int16",
+      "signed": true,
+      "vref": 3.3,
+      "start_time": "2026-11-20 14:00:00",
+      "channel": "CH0",
+      "extra": {
+        "source": "adcscope synth",
+        "f0_hz": 1234.5
+      }
+    },
+    "n_samples": 2000000,
+    "duration_s": 40.0
+  },
+  "performance": {
+    "elapsed_s": 0.101,
+    "mean_lsb": -1.018,
+    "ac_rms_lsb": 1290.828,
+    "min_code": -2048,
+    "max_code": 2047,
+    "rail_samples": 237,
+    "rail_ratio_ppm": 118.5,
+    "mean_v": -0.00082,
+    "ac_rms_v": 1.039973,
+    "throughput_msps": 19.71,
+    "file_mb": 3.81
+  },
+  "glitches": {
+    "counts": {
+      "spike": 40,
+      "saturation": 6,
+      "stuck": 5
+    },
+    "total": 51,
+    "spike_threshold_lsb": 16.0
+  },
+  "spectrum": {
+    "nfft": 32768,
+    "segments": 61,
+    "clean_segments": 27,
+    "glitch_free": {
+      "f0_hz": 1234.5,
+      "amplitude_dbfs": -1.0,
+      "amplitude_lsb": 1825.284,
+      "thd_db": -65.01,
+      "snr_db": 63.629,
+      "sinad_db": 61.255,
+      "sfdr_dbc": 66.037,
+      "enob_bits": 9.883,
+      "enob_fs_bits": 10.049,
+      "noise_floor_dbfs": -103.752,
+      "harmonics": [
+        {
+          "order": 2,
+          "freq_hz": 2468.87,
+          "dbc": -72.02
+        },
+        {
+          "order": 3,
+          "freq_hz": 3703.31,
+          "dbc": -65.99
+        },
+        {
+          "order": 4,
+          "freq_hz": 4937.74,
+          "dbc": -95.62
+        },
+        {
+          "order": 5,
+          "freq_hz": 6172.18,
+          "dbc": -94.99
+        },
+        {
+          "order": 6,
+          "freq_hz": 7406.62,
+          "dbc": -95.99
+        }
+      ]
+    },
+    "all": {
+      "f0_hz": 1234.5,
+      "amplitude_dbfs": -1.01,
+      "amplitude_lsb": 1823.173,
+      "thd_db": -61.897,
+      "snr_db": 25.255,
+      "sinad_db": 25.254,
+      "sfdr_dbc": 39.723,
+      "enob_bits": 3.903,
+      "enob_fs_bits": 4.071,
+      "noise_floor_dbfs": -65.388,
+      "harmonics": [
+        {
+          "order": 2,
+          "freq_hz": 2468.87,
+          "dbc": -66.08
+        },
+        {
+          "order": 3,
+          "freq_hz": 3703.31,
+          "dbc": -65.02
+        },
+        {
+          "order": 4,
+          "freq_hz": 4939.27,
+          "dbc": -73.86
+        },
+        {
+          "order": 5,
+          "freq_hz": 6175.23,
+          "dbc": -76.15
+        },
+        {
+          "order": 6,
+          "freq_hz": 7403.56,
+          "dbc": -77.19
+        }
+      ]
+    }
+  },
+  "log": {
+    "file": "sample_data/device.log",
+    "total_lines": 179,
+    "parsed": 176,
+    "malformed": 3,
+    "levels": {
+      "INFO": 81,
+      "ERROR": 49,
+      "DEBUG": 23,
+      "WARN": 23
+    },
+    "top_codes": [
+      {
+        "module": "SPI1",
+        "code": "0x13",
+        "count": 32
+      },
+      {
+        "module": "I2C0",
+        "code": "-121",
+        "count": 12
+      },
+      {
+        "module": "PWR",
+        "code": "0x50",
+        "count": 12
+      },
+      {
+        "module": "AFE",
+        "code": "0x21",
+        "count": 6
+      },
+      {
+        "module": "DMA",
+        "code": "0x42",
+        "count": 5
+      },
+      {
+        "module": "SPI1",
+        "code": "0x31",
+        "count": 5
+      }
+    ],
+    "bursts": [
+      {
+        "start": "2026-11-20 14:00:28.001",
+        "end": "2026-11-20 14:00:29.433",
+        "count": 14,
+        "duration_s": 1.432
+      },
+      {
+        "start": "2026-11-20 14:00:31.689",
+        "end": "2026-11-20 14:00:33.321",
+        "count": 6,
+        "duration_s": 1.632
+      }
+    ]
+  },
+  "correlation": {
+    "window_s": 0.05,
+    "n_glitches": 51,
+    "matched_glitches": 43,
+    "match_ratio": 0.8431372549019608,
+    "baseline_ratio": 0.14914562795909714,
+    "lift": 5.653114116983632,
+    "top_matched": [
+      {
+        "module": "SPI1",
+        "template": "CRC mismatch frame=# code=#",
+        "count": 32
+      },
+      {
+        "module": "AFE",
+        "template": "input over-range ch=# code=#",
+        "count": 6
+      },
+      {
+        "module": "SPI1",
+        "template": "timeout waiting for DRDY code=#",
+        "count": 4
+      },
+      {
+        "module": "DMA",
+        "template": "FIFO underrun, buffer re-armed code=#",
+        "count": 1
+      }
+    ]
+  },
+  "evaluation_vs_ground_truth": {
+    "spike": {
+      "truth": 40,
+      "detected": 40,
+      "true_positive": 40,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "saturation": {
+      "truth": 6,
+      "detected": 6,
+      "true_positive": 6,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "stuck": {
+      "truth": 5,
+      "detected": 5,
+      "true_positive": 5,
+      "recall": 1.0,
+      "precision": 1.0
+    }
+  }
+}

@@ -1,0 +1,73 @@
+﻿timestamp,t,level,module,message,template,code
+2026-11-20 14:00:00.251,1795183200.251,ERROR,SPI1,CRC mismatch frame=2704 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:01.470,1795183201.47,WARN,SPI1,timeout waiting for DRDY code=0x31,timeout waiting for DRDY code=#,0x31
+2026-11-20 14:00:01.477,1795183201.477,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42","FIFO underrun, buffer re-armed code=#",0x42
+2026-11-20 14:00:01.798,1795183201.798,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42","FIFO underrun, buffer re-armed code=#",0x42
+2026-11-20 14:00:01.801,1795183201.801,WARN,SPI1,timeout waiting for DRDY code=0x31,timeout waiting for DRDY code=#,0x31
+2026-11-20 14:00:02.022,1795183202.022,WARN,PWR,VDD droop 3.23V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:02.257,1795183202.257,ERROR,SPI1,CRC mismatch frame=3997 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:02.338,1795183202.338,WARN,PWR,VDD droop 3.14V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:02.744,1795183202.744,WARN,PWR,VDD droop 3.17V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:04.629,1795183204.629,WARN,SPI1,timeout waiting for DRDY code=0x31,timeout waiting for DRDY code=#,0x31
+2026-11-20 14:00:04.631,1795183204.631,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42","FIFO underrun, buffer re-armed code=#",0x42
+2026-11-20 14:00:04.794,1795183204.794,ERROR,SPI1,CRC mismatch frame=4353 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:05.126,1795183205.126,WARN,PWR,VDD droop 3.17V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:05.699,1795183205.699,WARN,SPI1,timeout waiting for DRDY code=0x31,timeout waiting for DRDY code=#,0x31
+2026-11-20 14:00:05.702,1795183205.702,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42","FIFO underrun, buffer re-armed code=#",0x42
+2026-11-20 14:00:06.434,1795183206.434,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:06.773,1795183206.773,WARN,PWR,VDD droop 3.14V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:08.633,1795183208.633,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:08.654,1795183208.654,WARN,PWR,VDD droop 3.22V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:09.034,1795183209.034,ERROR,SPI1,CRC mismatch frame=6531 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:09.595,1795183209.595,WARN,PWR,VDD droop 3.13V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:10.215,1795183210.215,ERROR,SPI1,CRC mismatch frame=6745 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:11.156,1795183211.156,ERROR,SPI1,CRC mismatch frame=9634 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:11.423,1795183211.423,ERROR,SPI1,CRC mismatch frame=10843 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:11.657,1795183211.657,WARN,PWR,VDD droop 3.11V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:13.660,1795183213.66,ERROR,SPI1,CRC mismatch frame=14734 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:13.682,1795183213.682,ERROR,SPI1,CRC mismatch frame=17450 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:17.811,1795183217.811,ERROR,SPI1,CRC mismatch frame=19113 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:18.650,1795183218.65,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:18.726,1795183218.726,ERROR,SPI1,CRC mismatch frame=22365 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:19.130,1795183219.13,ERROR,SPI1,CRC mismatch frame=25333 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:19.752,1795183219.752,WARN,PWR,VDD droop 3.19V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:19.995,1795183219.995,ERROR,SPI1,CRC mismatch frame=28065 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:20.187,1795183220.187,ERROR,SPI1,CRC mismatch frame=28364 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:20.380,1795183220.38,ERROR,SPI1,CRC mismatch frame=28754 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:20.595,1795183220.595,WARN,SPI1,timeout waiting for DRDY code=0x31,timeout waiting for DRDY code=#,0x31
+2026-11-20 14:00:20.608,1795183220.608,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42","FIFO underrun, buffer re-armed code=#",0x42
+2026-11-20 14:00:21.636,1795183221.636,WARN,PWR,VDD droop 3.22V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:22.313,1795183222.313,WARN,PWR,VDD droop 3.10V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:23.129,1795183223.129,ERROR,SPI1,CRC mismatch frame=29817 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:23.298,1795183223.298,ERROR,SPI1,CRC mismatch frame=30171 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:24.491,1795183224.491,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:27.354,1795183227.354,ERROR,SPI1,CRC mismatch frame=32962 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:28.001,1795183228.001,ERROR,SPI1,CRC mismatch frame=35512 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:28.035,1795183228.035,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.038,1795183228.038,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.466,1795183228.466,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.565,1795183228.565,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.587,1795183228.587,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.697,1795183228.697,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.716,1795183228.716,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.724,1795183228.724,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.766,1795183228.766,ERROR,SPI1,CRC mismatch frame=37884 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:28.831,1795183228.831,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.897,1795183228.897,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:28.947,1795183228.947,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:29.433,1795183229.433,ERROR,I2C0,NACK addr=0x48 err=-121,NACK addr=# err=#,-121
+2026-11-20 14:00:31.006,1795183231.006,ERROR,SPI1,CRC mismatch frame=39879 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:31.689,1795183231.689,ERROR,SPI1,CRC mismatch frame=40439 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:31.866,1795183231.866,ERROR,SPI1,CRC mismatch frame=43210 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:32.289,1795183232.289,ERROR,SPI1,CRC mismatch frame=45823 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:32.636,1795183232.636,ERROR,SPI1,CRC mismatch frame=47586 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:32.825,1795183232.825,ERROR,SPI1,CRC mismatch frame=48804 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:33.321,1795183233.321,ERROR,SPI1,CRC mismatch frame=52533 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:33.773,1795183233.773,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:33.943,1795183233.943,WARN,PWR,VDD droop 3.15V code=0x50,VDD droop #V code=#,0x50
+2026-11-20 14:00:34.266,1795183234.266,WARN,AFE,input over-range ch=0 code=0x21,input over-range ch=# code=#,0x21
+2026-11-20 14:00:36.474,1795183236.474,ERROR,SPI1,CRC mismatch frame=54882 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:37.763,1795183237.763,ERROR,SPI1,CRC mismatch frame=56021 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:39.520,1795183239.52,ERROR,SPI1,CRC mismatch frame=56645 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:39.580,1795183239.58,ERROR,SPI1,CRC mismatch frame=57783 code=0x13,CRC mismatch frame=# code=#,0x13
+2026-11-20 14:00:39.782,1795183239.782,ERROR,SPI1,CRC mismatch frame=61635 code=0x13,CRC mismatch frame=# code=#,0x13

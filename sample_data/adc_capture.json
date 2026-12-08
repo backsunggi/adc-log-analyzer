@@ -1,0 +1,13 @@
+{
+  "fs": 50000.0,
+  "bits": 12,
+  "dtype": "int16",
+  "signed": true,
+  "vref": 3.3,
+  "start_time": "2026-11-20 14:00:00",
+  "channel": "CH0",
+  "extra": {
+    "source": "adcscope synth",
+    "f0_hz": 1234.5
+  }
+}

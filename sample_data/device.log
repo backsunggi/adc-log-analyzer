@@ -1,0 +1,179 @@
+2026-11-20 14:00:00.000 [INFO] SYS: acquisition start fs=50000 bits=12
+2026-11-20 14:00:00.251 [ERROR] SPI1: CRC mismatch frame=2704 code=0x13
+2026-11-20 14:00:00.500 [INFO] SYS: heartbeat seq=1 temp=36.1C
+2026-11-20 14:00:01.000 [INFO] SYS: heartbeat seq=2 temp=35.8C
+2026-11-20 14:00:01.263 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:01.470 [WARN] SPI1: timeout waiting for DRDY code=0x31
+2026-11-20 14:00:01.477 [ERROR] DMA: FIFO underrun, buffer re-armed code=0x42
+2026-11-20 14:00:01.500 [INFO] SYS: heartbeat seq=3 temp=36.2C
+2026-11-20 14:00:01.549 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:01.798 [ERROR] DMA: FIFO underrun, buffer re-armed code=0x42
+2026-11-20 14:00:01.801 [WARN] SPI1: timeout waiting for DRDY code=0x31
+2026-11-20 14:00:02.000 [INFO] SYS: heartbeat seq=4 temp=35.8C
+2026-11-20 14:00:02.022 [WARN] PWR: VDD droop 3.23V code=0x50
+2026-11-20 14:00:02.257 [ERROR] SPI1: CRC mismatch frame=3997 code=0x13
+2026-11-20 14:00:02.338 [WARN] PWR: VDD droop 3.14V code=0x50
+2026-11-20 14:00:02.500 [INFO] SYS: heartbeat seq=5 temp=35.7C
+2026-11-20 14:00:02.744 [WARN] PWR: VDD droop 3.17V code=0x50
+2026-11-20 14:00:03.000 [INFO] SYS: heartbeat seq=6 temp=36.1C
+2026-11-20 14:00:03.500 [INFO] SYS: heartbeat seq=7 temp=35.9C
+2026-11-20 14:00:04.000 [INFO] SYS: heartbeat seq=8 temp=36.0C
+2026-11-20 14:00:04.037 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:04.500 [INFO] SYS: heartbeat seq=9 temp=35.5C
+2026-11-20 14:00:04.629 [WARN] SPI1: timeout waiting for DRDY code=0x31
+2026-11-20 14:00:04.631 [ERROR] DMA: FIFO underrun, buffer re-armed code=0x42
+2026-11-20 14:00:04.794 [ERROR] SPI1: CRC mismatch frame=4353 code=0x13
+2026-11-20 14:00:05.000 [INFO] SYS: heartbeat seq=10 temp=35.9C
+2026-11-20 14:00:05.126 [WARN] PWR: VDD droop 3.17V code=0x50
+2026-11-20 14:00:05.500 [INFO] SYS: heartbeat seq=11 temp=36.1C
+2026-11-20 14:00:05.699 [WARN] SPI1: timeout waiting for DRDY code=0x31
+2026-11-20 14:00:05.702 [ERROR] DMA: FIFO underrun, buffer re-armed code=0x42
+2026-11-20 14:00:06.000 [INFO] SYS: heartbeat seq=12 temp=35.7C
+2026-11-20 14:00:06.434 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:06.500 [INFO] SYS: heartbeat seq=13 temp=36.2C
+2026-11-20 14:00:06.773 [WARN] PWR: VDD droop 3.14V code=0x50
+2026-11-20 14:00:06.803 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:07.000 [INFO] SYS: heartbeat seq=14 temp=35.4C
+2026-11-20 14:00:07.500 [INFO] SYS: heartbeat seq=15 temp=35.9C
+2026-11-20 14:00:07.611 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:08.000 [INFO] SYS: heartbeat seq=16 temp=36.2C
+2026-11-20 14:00:08.500 [INFO] SYS: heartbeat seq=17 temp=36.0C
+2026-11-20 14:00:08.633 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:08.654 [WARN] PWR: VDD droop 3.22V code=0x50
+2026-11-20 14:00:09.000 [INFO] SYS: heartbeat seq=18 temp=35.8C
+2026-11-20 14:00:09.034 [ERROR] SPI1: CRC mismatch frame=6531 code=0x13
+2026-11-20 14:00:09.500 [INFO] SYS: heartbeat seq=19 temp=36.6C
+2026-11-20 14:00:09.595 [WARN] PWR: VDD droop 3.13V code=0x50
+2026-11-20 14:00:10.000 [INFO] SYS: heartbeat seq=20 temp=36.2C
+2026-11-20 14:00:10.215 [ERROR] SPI1: CRC mismatch frame=6745 code=0x13
+2026-11-20 14:00:10.500 [INFO] SYS: heartbeat seq=21 temp=35.9C
+2026-11-20 14:00:10.861 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:11.000 [INFO] SYS: heartbeat seq=22 temp=36.2C
+2026-11-20 14:00:11.156 [ERROR] SPI1: CRC mismatch frame=9634 code=0x13
+2026-11-20 14:00:11.423 [ERROR] SPI1: CRC mismatch frame=10843 code=0x13
+2026-11-20 14:00:11.500 [INFO] SYS: heartbeat seq=23 temp=36.4C
+2026-11-20 14:00:11.657 [WARN] PWR: VDD droop 3.11V code=0x50
+2026-11-20 14:00:12.000 [INFO] SYS: heartbeat seq=24 temp=35.8C
+2026-11-20 14:00:12.323 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:12.500 [INFO] SYS: heartbeat seq=25 temp=35.9C
+2026-11-20 14:00:13.000 [INFO] SYS: heartbeat seq=26 temp=36.0C
+2026-11-20 14:00:13.500 [INFO] SYS: heartbeat seq=27 temp=35.7C
+2026-11-20 14:00:13.660 [ERROR] SPI1: CRC mismatch frame=14734 code=0x13
+2026-11-20 14:00:13.682 [ERROR] SPI1: CRC mismatch frame=17450 code=0x13
+2026-11-20 14:00:14.000 [INFO] SYS: heartbeat seq=28 temp=35.8C
+2026-11-20 14:00:14.500 [INFO] SYS: heartbeat seq=29 temp=35.9C
+2026-11-20 14:00:15.000 [INFO] SYS: heartbeat seq=30 temp=35.9C
+2026-11-20 14:00:15.500 [INFO] SYS: heartbeat seq=31 temp=36.5C
+2026-11-20 14:00:16.000 [INFO] SYS: heartbeat seq=32 temp=35.7C
+2026-11-20 14:00:16.388 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:16.500 [INFO] SYS: heartbeat seq=33 temp=36.8C
+2026-11-20 14:00:17.000 [INFO] SYS: heartbeat seq=34 temp=35.5C
+2026-11-20 14:00:17.500 [INFO] SYS: heartbeat seq=35 temp=36.0C
+2026-11-20 14:00:17.631 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:17.811 [ERROR] SPI1: CRC mismatch frame=19113 code=0x13
+2026-11-20 14:00:18.000 [INFO] SYS: heartbeat seq=36 temp=36.2C
+2026-11-20 14:00:18.500 [INFO] SYS: heartbeat seq=37 temp=36.0C
+2026-11-20 14:00:18.650 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:18.726 [ERROR] SPI1: CRC mismatch frame=22365 code=0x13
+2026-11-20 14:00:19.000 [INFO] SYS: heartbeat seq=38 temp=35.7C
+2026-11-20 14:00:19.130 [ERROR] SPI1: CRC mismatch frame=25333 code=0x13
+2026-11-20 14:00:19.500 [INFO] SYS: heartbeat seq=39 temp=35.8C
+2026-11-20 14:00:19.752 [WARN] PWR: VDD droop 3.19V code=0x50
+2026-11-20 14:00:19.995 [ERROR] SPI1: CRC mismatch frame=28065 code=0x13
+2026-11-20 14:00:20.000 [INFO] SYS: heartbeat seq=40 temp=35.9C
+2026-11-20 14:00:20.187 [ERROR] SPI1: CRC mismatch frame=28364 code=0x13
+2026-11-20 14:00:20.380 [ERROR] SPI1: CRC mismatch frame=28754 code=0x13
+2026-11-20 14:00:20.500 [INFO] SYS: heartbeat seq=41 temp=35.8C
+2026-11-20 14:00:20.595 [WARN] SPI1: timeout waiting for DRDY code=0x31
+2026-11-20 14:00:20.608 [ERROR] DMA: FIFO underrun, buffer re-armed code=0x42
+2026-11-20 14:00:20.769 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:21.000 [INFO] SYS: heartbeat seq=42 temp=36.2C
+2026-11-20 14:00:21.500 [INFO] SYS: heartbeat seq=43 temp=36.1C
+2026-11-20 14:00:21.636 [WARN] PWR: VDD droop 3.22V code=0x50
+2026-11-20 14:00:22.000 [INFO] SYS: heartbeat seq=44 temp=36.3C
+2026-11-20 14:00:22.313 [WARN] PWR: VDD droop 3.10V code=0x50
+2026-11-20 14:00:22.500 [INFO] SYS: heartbeat seq=45 temp=35.5C
+2026-11-20 14:00:22.568 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:23.000 [INFO] SYS: heartbeat seq=46 temp=35.8C
+2026-11-20 14:00:23.129 [ERROR] SPI1: CRC mismatch frame=29817 code=0x13
+2026-11-20 14:00:23.298 [ERROR] SPI1: CRC mismatch frame=30171 code=0x13
+2026-11-20 14:00:23.500 [INFO] SYS: heartbeat seq=47 temp=36.2C
+2026-11-20 14:00:23.785 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:24.000 [INFO] SYS: heartbeat seq=48 temp=36.3C
+2026-11-20 14:00:24.491 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:24.500 [INFO] SYS: heartbeat seq=49 temp=36.1C
+2026-11-20 14:00:25.000 [INFO] SYS: heartbeat seq=50 temp=35.7C
+2026-11-20 14:00:25.500 [INFO] SYS: heartbeat seq=51 temp=35.9C
+2026-11-20 14:00:25.564 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:26.000 [INFO] SYS: heartbeat seq=52 temp=36.1C
+2026-11-20 14:00:26.500 [INFO] SYS: heartbeat seq=53 temp=36.4C
+2026-11-20 14:00:27.000 [INFO] SYS: heartbeat seq=54 temp=36.4C
+2026-11-20 14:00:27.354 [ERROR] SPI1: CRC mismatch frame=32962 code=0x13
+2026-11-20 14:00:27.500 [INFO] SYS: heartbeat seq=55 temp=36.0C
+2026-11-20 14:00:27.768 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:1
+2026-11-20 14:00:28.000 [INFO] SYS: heartbeat seq=56 temp=35.6C
+2026-11-20 14:00:28.001 [ERROR] SPI1: CRC mismatch frame=35512 code=0x13
+2026-11-20 14:00:28.035 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.038 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.466 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.500 [INFO] SYS: heartbeat seq=57 temp=36.0C
+2026-11-20 14:00:28.531 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:28.565 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.587 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.697 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.716 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.724 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.766 [ERROR] SPI1: CRC mismatch frame=37884 code=0x13
+2026-11-20 14:00:28.831 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.897 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:28.947 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:29.000 [INFO] SYS: heartbeat seq=58 temp=36.0C
+2026-11-20 14:00:29.141 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:29.433 [ERROR] I2C0: NACK addr=0x48 err=-121
+2026-11-20 14:00:29.500 [INFO] SYS: heartbeat seq=59 temp=35.9C
+2026-11-20 14:00:29.514 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:30.000 [INFO] SYS: heartbeat seq=60 temp=35.7C
+2026-11-20 14:00:30.500 [INFO] SYS: heartbeat seq=61 temp=36.2C
+--- watchdog kicked ---
+2026-11-20 14:00:31.000 [INFO] SYS: heartbeat seq=62 temp=36.0C
+2026-11-20 14:00:31.006 [ERROR] SPI1: CRC mismatch frame=39879 code=0x13
+2026-11-20 14:00:31.500 [INFO] SYS: heartbeat seq=63 temp=36.5C
+2026-11-20 14:00:31.680 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:31.689 [ERROR] SPI1: CRC mismatch frame=40439 code=0x13
+2026-11-20 14:00:31.866 [ERROR] SPI1: CRC mismatch frame=43210 code=0x13
+2026-11-20 14:00:32.000 [INFO] SYS: heartbeat seq=64 temp=36.0C
+2026-11-20 14:00:32.289 [ERROR] SPI1: CRC mismatch frame=45823 code=0x13
+2026-11-20 14:00:32.500 [INFO] SYS: heartbeat seq=65 temp=35.8C
+2026-11-20 14:00:32.636 [ERROR] SPI1: CRC mismatch frame=47586 code=0x13
+2026-11-20 14:00:32.746 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:32.825 [ERROR] SPI1: CRC mismatch frame=48804 code=0x13
+2026-11-20 14:00:33.000 [INFO] SYS: heartbeat seq=66 temp=36.8C
+2026-11-20 14:00:33.226 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:33.321 [ERROR] SPI1: CRC mismatch frame=52533 code=0x13
+2026-11-20 14:00:33.500 [INFO] SYS: heartbeat seq=67 temp=36.1C
+2026-11-20 14:00:33.773 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:33.943 [WARN] PWR: VDD droop 3.15V code=0x50
+2026-11-20 14:00:34.000 [INFO] SYS: heartbeat seq=68 temp=36.1C
+2026-11-20 14:00:34.266 [WARN] AFE: input over-range ch=0 code=0x21
+2026-11-20 14:00:34.500 [INFO] SYS: heartbeat seq=69 temp=36.2C
+2026-11-20 14:00:35.000 [INFO] SYS: heartbeat seq=70 temp=35.6C
+2026-11-20 14:00:35.500 [INFO] SYS: heartbeat seq=71 temp=35.4C
+2026-11-20 14:00:35.898 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:36.000 [INFO] SYS: heartbeat seq=72 temp=35.8C
+2026-11-20 14:00:36.474 [ERROR] SPI1: CRC mismatch frame=54882 code=0x13
+2026-11-20 14:00:36.500 [INFO] SYS: heartbeat seq=73 temp=36.1C
+2026-11-20 14:00:37.000 [INFO] SYS: heartbeat seq=74 temp=36.4C
+2026-11-20 14:00:37.500 [INFO] SYS: heartbeat seq=75 temp=36.2C
+2026-11-20 14:00:37.763 [ERROR] SPI1: CRC mismatch frame=56021 code=0x13
+2026-11-20 14:00:38.000 [INFO] SYS: heartbeat seq=76 temp=36.4C
+2026-11-20 14:00:38.085 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:38.500 [INFO] SYS: heartbeat seq=77 temp=35.9C
+2026-11-20 14:00:39.000 [INFO] SYS: heartbeat seq=78 temp=36.2C
+2026-11-20 14:00:39.500 [INFO] SYS: heartbeat seq=79 temp=36.1C
+2026-11-20 14:00:39.520 [ERROR] SPI1: CRC mismatch frame=56645 code=0x13
+2026-11-20 14:00:39.580 [ERROR] SPI1: CRC mismatch frame=57783 code=0x13
+2026-11-20 14:00:39.734 [DEBUG] SPI1: frames ok=97
+2026-11-20 14:00:39.782 [ERROR] SPI1: CRC mismatch frame=61635 code=0x13
+  garbage
+2026-11-20 14:00:39.990 [INFO] SYS: acquisition stop

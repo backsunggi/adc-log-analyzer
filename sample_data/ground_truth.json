@@ -1,0 +1,312 @@
+{
+ "fs": 50000.0,
+ "n_samples": 2000000,
+ "events": [
+  {
+   "kind": "spike",
+   "start": 12509,
+   "end": 12511,
+   "magnitude_lsb": -1388.2
+  },
+  {
+   "kind": "stuck",
+   "start": 73217,
+   "end": 73816,
+   "mode": "hold"
+  },
+  {
+   "kind": "stuck",
+   "start": 89708,
+   "end": 89852,
+   "mode": "zero"
+  },
+  {
+   "kind": "spike",
+   "start": 112841,
+   "end": 112843,
+   "magnitude_lsb": 844.1
+  },
+  {
+   "kind": "stuck",
+   "start": 230968,
+   "end": 231340,
+   "mode": "hold"
+  },
+  {
+   "kind": "spike",
+   "start": 239689,
+   "end": 239690,
+   "magnitude_lsb": -484.1
+  },
+  {
+   "kind": "spike",
+   "start": 264355,
+   "end": 264357,
+   "magnitude_lsb": -409.7
+  },
+  {
+   "kind": "stuck",
+   "start": 284548,
+   "end": 285015,
+   "mode": "zero"
+  },
+  {
+   "kind": "saturation",
+   "start": 321783,
+   "end": 321795,
+   "rail": 2047
+  },
+  {
+   "kind": "saturation",
+   "start": 431756,
+   "end": 431779,
+   "rail": 2047
+  },
+  {
+   "kind": "spike",
+   "start": 451513,
+   "end": 451515,
+   "magnitude_lsb": 420.8
+  },
+  {
+   "kind": "spike",
+   "start": 510719,
+   "end": 510720,
+   "magnitude_lsb": -155.0
+  },
+  {
+   "kind": "spike",
+   "start": 557737,
+   "end": 557738,
+   "magnitude_lsb": 358.5
+  },
+  {
+   "kind": "spike",
+   "start": 570993,
+   "end": 570994,
+   "magnitude_lsb": -1338.4
+  },
+  {
+   "kind": "spike",
+   "start": 601131,
+   "end": 601132,
+   "magnitude_lsb": 1293.7
+  },
+  {
+   "kind": "spike",
+   "start": 606852,
+   "end": 606853,
+   "magnitude_lsb": 1151.4
+  },
+  {
+   "kind": "spike",
+   "start": 682687,
+   "end": 682688,
+   "magnitude_lsb": -880.5
+  },
+  {
+   "kind": "spike",
+   "start": 683840,
+   "end": 683841,
+   "magnitude_lsb": 1326.3
+  },
+  {
+   "kind": "spike",
+   "start": 890372,
+   "end": 890373,
+   "magnitude_lsb": -957.5
+  },
+  {
+   "kind": "saturation",
+   "start": 932596,
+   "end": 932649,
+   "rail": -2048
+  },
+  {
+   "kind": "spike",
+   "start": 935998,
+   "end": 935999,
+   "magnitude_lsb": -673.3
+  },
+  {
+   "kind": "spike",
+   "start": 956385,
+   "end": 956386,
+   "magnitude_lsb": -352.8
+  },
+  {
+   "kind": "spike",
+   "start": 999574,
+   "end": 999575,
+   "magnitude_lsb": 662.3
+  },
+  {
+   "kind": "spike",
+   "start": 1009078,
+   "end": 1009079,
+   "magnitude_lsb": 946.5
+  },
+  {
+   "kind": "spike",
+   "start": 1018856,
+   "end": 1018857,
+   "magnitude_lsb": 1011.3
+  },
+  {
+   "kind": "stuck",
+   "start": 1029718,
+   "end": 1030236,
+   "mode": "hold"
+  },
+  {
+   "kind": "spike",
+   "start": 1106780,
+   "end": 1106781,
+   "magnitude_lsb": 353.6
+  },
+  {
+   "kind": "spike",
+   "start": 1156271,
+   "end": 1156272,
+   "magnitude_lsb": -473.4
+  },
+  {
+   "kind": "spike",
+   "start": 1164755,
+   "end": 1164756,
+   "magnitude_lsb": -280.6
+  },
+  {
+   "kind": "saturation",
+   "start": 1224629,
+   "end": 1224684,
+   "rail": 2047
+  },
+  {
+   "kind": "spike",
+   "start": 1243869,
+   "end": 1243870,
+   "magnitude_lsb": 440.3
+  },
+  {
+   "kind": "spike",
+   "start": 1249690,
+   "end": 1249691,
+   "magnitude_lsb": 555.6
+  },
+  {
+   "kind": "spike",
+   "start": 1367623,
+   "end": 1367624,
+   "magnitude_lsb": 1044.0
+  },
+  {
+   "kind": "spike",
+   "start": 1399747,
+   "end": 1399748,
+   "magnitude_lsb": -1290.9
+  },
+  {
+   "kind": "spike",
+   "start": 1438063,
+   "end": 1438064,
+   "magnitude_lsb": 1370.3
+  },
+  {
+   "kind": "spike",
+   "start": 1550268,
+   "end": 1550270,
+   "magnitude_lsb": 346.4
+  },
+  {
+   "kind": "spike",
+   "start": 1584153,
+   "end": 1584154,
+   "magnitude_lsb": -1402.7
+  },
+  {
+   "kind": "spike",
+   "start": 1592950,
+   "end": 1592951,
+   "magnitude_lsb": 393.7
+  },
+  {
+   "kind": "spike",
+   "start": 1614096,
+   "end": 1614097,
+   "magnitude_lsb": 1016.1
+  },
+  {
+   "kind": "spike",
+   "start": 1631664,
+   "end": 1631665,
+   "magnitude_lsb": 658.0
+  },
+  {
+   "kind": "spike",
+   "start": 1641171,
+   "end": 1641173,
+   "magnitude_lsb": -473.3
+  },
+  {
+   "kind": "spike",
+   "start": 1665967,
+   "end": 1665968,
+   "magnitude_lsb": -1332.9
+  },
+  {
+   "kind": "saturation",
+   "start": 1688794,
+   "end": 1688830,
+   "rail": 2047
+  },
+  {
+   "kind": "saturation",
+   "start": 1713468,
+   "end": 1713517,
+   "rail": 2047
+  },
+  {
+   "kind": "spike",
+   "start": 1745612,
+   "end": 1745613,
+   "magnitude_lsb": -889.3
+  },
+  {
+   "kind": "spike",
+   "start": 1792838,
+   "end": 1792839,
+   "magnitude_lsb": -1164.3
+  },
+  {
+   "kind": "spike",
+   "start": 1823595,
+   "end": 1823596,
+   "magnitude_lsb": -652.5
+  },
+  {
+   "kind": "spike",
+   "start": 1888030,
+   "end": 1888032,
+   "magnitude_lsb": -315.9
+  },
+  {
+   "kind": "spike",
+   "start": 1975964,
+   "end": 1975965,
+   "magnitude_lsb": 1038.0
+  },
+  {
+   "kind": "spike",
+   "start": 1978957,
+   "end": 1978958,
+   "magnitude_lsb": -857.0
+  },
+  {
+   "kind": "spike",
+   "start": 1989018,
+   "end": 1989019,
+   "magnitude_lsb": 614.7
+  }
+ ]
+}

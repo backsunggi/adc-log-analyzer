@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+# 실행 시 생성되는 리포트 (예시 리포트는 docs/example_report 에 커밋)
+report/
+big_data/

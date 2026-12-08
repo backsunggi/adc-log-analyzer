@@ -1,0 +1,44 @@
+﻿glitch_idx,dt_ms,timestamp,level,module,message
+0,0.8,2026-11-20 14:00:00.251,ERROR,SPI1,CRC mismatch frame=2704 code=0x13
+1,5.68,2026-11-20 14:00:01.470,WARN,SPI1,timeout waiting for DRDY code=0x31
+2,3.84,2026-11-20 14:00:01.798,ERROR,DMA,"FIFO underrun, buffer re-armed code=0x42"
+3,0.18,2026-11-20 14:00:02.257,ERROR,SPI1,CRC mismatch frame=3997 code=0x13
+4,9.66,2026-11-20 14:00:04.629,WARN,SPI1,timeout waiting for DRDY code=0x31
+5,0.22,2026-11-20 14:00:04.794,ERROR,SPI1,CRC mismatch frame=4353 code=0x13
+7,8.04,2026-11-20 14:00:05.699,WARN,SPI1,timeout waiting for DRDY code=0x31
+8,-1.66,2026-11-20 14:00:06.434,WARN,AFE,input over-range ch=0 code=0x21
+9,-2.12,2026-11-20 14:00:08.633,WARN,AFE,input over-range ch=0 code=0x21
+10,3.74,2026-11-20 14:00:09.034,ERROR,SPI1,CRC mismatch frame=6531 code=0x13
+11,0.62,2026-11-20 14:00:10.215,ERROR,SPI1,CRC mismatch frame=6745 code=0x13
+12,1.26,2026-11-20 14:00:11.156,ERROR,SPI1,CRC mismatch frame=9634 code=0x13
+13,3.14,2026-11-20 14:00:11.423,ERROR,SPI1,CRC mismatch frame=10843 code=0x13
+16,6.26,2026-11-20 14:00:13.660,ERROR,SPI1,CRC mismatch frame=14734 code=0x13
+17,5.2,2026-11-20 14:00:13.682,ERROR,SPI1,CRC mismatch frame=17450 code=0x13
+18,3.56,2026-11-20 14:00:17.811,ERROR,SPI1,CRC mismatch frame=19113 code=0x13
+19,-1.92,2026-11-20 14:00:18.650,WARN,AFE,input over-range ch=0 code=0x21
+20,6.04,2026-11-20 14:00:18.726,ERROR,SPI1,CRC mismatch frame=22365 code=0x13
+21,2.3,2026-11-20 14:00:19.130,ERROR,SPI1,CRC mismatch frame=25333 code=0x13
+22,3.52,2026-11-20 14:00:19.995,ERROR,SPI1,CRC mismatch frame=28065 code=0x13
+23,5.44,2026-11-20 14:00:20.187,ERROR,SPI1,CRC mismatch frame=28364 code=0x13
+24,2.88,2026-11-20 14:00:20.380,ERROR,SPI1,CRC mismatch frame=28754 code=0x13
+25,0.66,2026-11-20 14:00:20.595,WARN,SPI1,timeout waiting for DRDY code=0x31
+27,3.58,2026-11-20 14:00:23.129,ERROR,SPI1,CRC mismatch frame=29817 code=0x13
+28,2.9,2026-11-20 14:00:23.298,ERROR,SPI1,CRC mismatch frame=30171 code=0x13
+29,-1.58,2026-11-20 14:00:24.491,WARN,AFE,input over-range ch=0 code=0x21
+32,1.54,2026-11-20 14:00:27.354,ERROR,SPI1,CRC mismatch frame=32962 code=0x13
+33,6.06,2026-11-20 14:00:28.001,ERROR,SPI1,CRC mismatch frame=35512 code=0x13
+34,4.74,2026-11-20 14:00:28.766,ERROR,SPI1,CRC mismatch frame=37884 code=0x13
+35,0.62,2026-11-20 14:00:31.006,ERROR,SPI1,CRC mismatch frame=39879 code=0x13
+36,5.94,2026-11-20 14:00:31.689,ERROR,SPI1,CRC mismatch frame=40439 code=0x13
+37,7.0,2026-11-20 14:00:31.866,ERROR,SPI1,CRC mismatch frame=43210 code=0x13
+38,7.08,2026-11-20 14:00:32.289,ERROR,SPI1,CRC mismatch frame=45823 code=0x13
+39,2.72,2026-11-20 14:00:32.636,ERROR,SPI1,CRC mismatch frame=47586 code=0x13
+40,1.56,2026-11-20 14:00:32.825,ERROR,SPI1,CRC mismatch frame=48804 code=0x13
+41,1.66,2026-11-20 14:00:33.321,ERROR,SPI1,CRC mismatch frame=52533 code=0x13
+42,-2.88,2026-11-20 14:00:33.773,WARN,AFE,input over-range ch=0 code=0x21
+43,-3.36,2026-11-20 14:00:34.266,WARN,AFE,input over-range ch=0 code=0x21
+46,2.1,2026-11-20 14:00:36.474,ERROR,SPI1,CRC mismatch frame=54882 code=0x13
+47,2.4,2026-11-20 14:00:37.763,ERROR,SPI1,CRC mismatch frame=56021 code=0x13
+48,0.72,2026-11-20 14:00:39.520,ERROR,SPI1,CRC mismatch frame=56645 code=0x13
+49,0.86,2026-11-20 14:00:39.580,ERROR,SPI1,CRC mismatch frame=57783 code=0x13
+50,1.64,2026-11-20 14:00:39.782,ERROR,SPI1,CRC mismatch frame=61635 code=0x13
